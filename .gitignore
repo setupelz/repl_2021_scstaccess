@@ -1,0 +1,24 @@
+# Household file: downloaded from doi:10.7910/DVN/AHFINM (v2.1) by Code/00_download_inputs.R (64 MB).
+/Data/raw/access_2015_2018_appended.dta
+
+# Written by run_all.R: workspace for Code/03 and Code/checks, outputs not in the paper
+/Data/processed/
+
+# Not for release
+/_not_for_release/
+/_local/
+
+# R environment
+/renv/library/
+/renv/staging/
+/renv/local/
+/renv/cellar/
+/renv/lock/
+/renv/python/
+/renv/sandbox/
+.Rhistory
+.RData
+.Rproj.user/
+
+# OS
+.DS_Store

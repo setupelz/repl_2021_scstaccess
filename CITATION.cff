@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this archive, cite the paper below. The data are cited by their Dataverse DOIs."
+title: "Replication archive: Energy access for marginalized communities: Evidence from rural North India, 2015–2018"
+type: software
+license: MIT
+authors:
+  - family-names: Pelz
+    given-names: Setu
+    affiliation: International Institute for Applied Systems Analysis
+    orcid: https://orcid.org/0000-0002-3528-8679
+  - family-names: Chindarkar
+    given-names: Namrata
+  - family-names: Urpelainen
+    given-names: Johannes
+identifiers:
+  - type: doi
+    value: 10.7910/DVN/YNDP93
+    description: "Harvard Dataverse replication deposit (data and 2020 code), CC0 1.0"
+preferred-citation:
+  type: article
+  title: "Energy access for marginalized communities: Evidence from rural North India, 2015–2018"
+  authors:
+    - family-names: Pelz
+      given-names: Setu
+    - family-names: Chindarkar
+      given-names: Namrata
+    - family-names: Urpelainen
+      given-names: Johannes
+  journal: "World Development"
+  volume: 137
+  start: 105204
+  year: 2021
+  doi: 10.1016/j.worlddev.2020.105204
