@@ -1,5 +1,9 @@
 # Energy access for marginalized communities: Evidence from rural North India, 2015–2018
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25122623.svg)](https://doi.org/10.5281/zenodo.25122623)
+
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25122623 (all versions).
+
 Replication archive for:
 
 > Pelz, S., Chindarkar, N. and Urpelainen, J. (2021). Energy access for
@@ -17,7 +21,7 @@ https://doi.org/10.7910/DVN/YNDP93 (CC0 1.0). Replication notes: `REPLICATION.md
 | `Data/raw/weights.dta` | Survey weights by village and wave (1,470 rows) | doi:10.7910/DVN/YNDP93 | CC0 1.0 | yes |
 
 The paper used the 2019 release of the household file (AHFINM version 1, also
-deposited in YNDP93). CEEW's 2026 release drops the interviewer name and
+deposited in YNDP93 until its version 3.0, which holds the 2026 release). CEEW's 2026 release drops the interviewer name and
 replaces supervisor and hamlet names with ids; every column the analysis uses
 is identical, and so are all tables, models and figure data. The 2019 file is
 not in this repository.
